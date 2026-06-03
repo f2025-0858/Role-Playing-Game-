@@ -1,0 +1,9 @@
+Optional music files go here.
+
+Because the songs are copyrighted, the project does NOT include the actual audio.
+To enable music, place your legally obtained files here with these exact names:
+
+gravity_infinity_tender.mp3
+bloodshot_tender.mp3
+
+The Settings screen has a music volume slider. If the files are missing, the game still runs normally.

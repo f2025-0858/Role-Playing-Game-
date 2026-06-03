@@ -1,0 +1,182 @@
+.root {
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-text-fill: #efe5c8;
+}
+
+.themed-root {
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+    -fx-padding: 22;
+}
+
+.start-menu-bg { -fx-background-image: url("../images/start_menu.png"); }
+.intro-bg { -fx-background-image: url("../images/intro_phase.jpg"); }
+.settings-bg { -fx-background-image: url("../images/curse_of_eldoria.jpg"); }
+.character-bg { -fx-background-image: url("../images/character_select.jpg"); }
+.map-bg { -fx-background-image: url("../images/world_map.jpg"); }
+.inventory-bg { -fx-background-image: url("../images/inventory_items.jpg"); }
+.ashvale-bg { -fx-background-image: url("../images/quest_combat_items.jpg"); }
+.forest-bg { -fx-background-image: url("../images/curse_of_eldoria.jpg"); }
+.mine-bg { -fx-background-image: url("../images/quest_combat_items.jpg"); }
+.swamp-bg { -fx-background-image: url("../images/world_map.jpg"); }
+.castle-bg { -fx-background-image: url("../images/malachar_castle_battle.jpg"); }
+.victory-bg { -fx-background-image: url("../images/ending_scene.jpg"); }
+.game-over-bg { -fx-background-image: url("../images/curse_of_eldoria.jpg"); }
+
+.main-menu-panel, .glass-panel, .side-panel, .center-panel, .action-box {
+    -fx-background-color: rgba(8, 9, 12, 0.72);
+    -fx-border-color: rgba(117, 207, 255, 0.50), rgba(239, 229, 200, 0.35);
+    -fx-border-width: 1.5, 0.5;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.82), 25, 0.25, 0, 8);
+}
+
+.main-menu-panel {
+    -fx-padding: 34 40 34 40;
+    -fx-translate-y: 45;
+}
+
+.title {
+    -fx-font-size: 60px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2ead2;
+    -fx-effect: dropshadow(gaussian, rgba(88, 203, 255, 0.7), 14, 0.35, 0, 0);
+}
+
+.subtitle {
+    -fx-font-size: 21px;
+    -fx-text-fill: #e8dcc1;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.small-hint {
+    -fx-font-size: 15px;
+    -fx-text-fill: #d7c7a1;
+    -fx-padding: 12 0 0 0;
+}
+
+.screen-heading {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2ead2;
+    -fx-effect: dropshadow(gaussian, rgba(88, 203, 255, 0.45), 10, 0.3, 0, 0);
+}
+
+.menu-button, .action-button {
+    -fx-background-color: linear-gradient(to bottom, rgba(30,35,40,0.88), rgba(5,7,10,0.94));
+    -fx-border-color: rgba(120, 213, 255, 0.65);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #f3ead2;
+    -fx-font-size: 18px;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover, .action-button:hover {
+    -fx-background-color: linear-gradient(to bottom, rgba(54,72,82,0.93), rgba(13,20,26,0.96));
+    -fx-border-color: #79d8ff;
+    -fx-effect: dropshadow(gaussian, rgba(83, 201, 255, 0.65), 14, 0.35, 0, 0);
+}
+
+.menu-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.class-card {
+    -fx-background-color: rgba(10, 12, 15, 0.74);
+    -fx-border-color: rgba(239, 229, 200, 0.45);
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-font-size: 17px;
+    -fx-text-fill: #efe5c8;
+}
+
+.class-card:selected {
+    -fx-border-color: #74d7ff;
+    -fx-effect: dropshadow(gaussian, rgba(83, 201, 255, 0.65), 18, 0.35, 0, 0);
+}
+
+.game-header {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2ead2;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 10, 0.3, 0, 4);
+}
+
+.stats-box, .hp-text, .room-title, .action-heading, .setting-label, .credits-text, .label, .check-box, .radio-button {
+    -fx-text-fill: #efe5c8;
+}
+
+.stats-box {
+    -fx-font-size: 16px;
+    -fx-line-spacing: 5px;
+}
+
+.hp-text {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.room-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.room-box, .log-box {
+    -fx-control-inner-background: rgba(5, 7, 10, 0.78);
+    -fx-background-color: rgba(5, 7, 10, 0.78);
+    -fx-text-fill: #efe5c8;
+    -fx-highlight-fill: rgba(116, 215, 255, 0.45);
+    -fx-highlight-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-border-color: rgba(239, 229, 200, 0.25);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.log-box {
+    -fx-font-size: 14px;
+}
+
+.action-heading {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: linear-gradient(to right, #8ecff2, #dcefff);
+    -fx-background-insets: 3;
+    -fx-background-radius: 5;
+}
+
+.progress-bar > .track {
+    -fx-background-color: rgba(0,0,0,0.65);
+    -fx-background-radius: 5;
+}
+
+.slider .track {
+    -fx-background-color: rgba(239, 229, 200, 0.35);
+}
+.slider .thumb {
+    -fx-background-color: #7fd6ff;
+}
+.combo-box, .text-field {
+    -fx-background-color: rgba(10,12,15,0.88);
+    -fx-text-fill: #efe5c8;
+    -fx-prompt-text-fill: #bcae91;
+    -fx-border-color: rgba(120, 213, 255, 0.45);
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 16px;
+}
+.credits-text { -fx-font-size: 22px; -fx-line-spacing: 10px; -fx-text-alignment: center; }
+.scroll-area { -fx-background-color: transparent; }
+
+.image-note { -fx-font-size: 18px; -fx-text-fill: #efe5c8; -fx-wrap-text: true; -fx-text-alignment: center; }
