@@ -35,7 +35,7 @@ void VoiceNarrator::speakWithSystemVoice(const string& text) const {
     string command = "powershell -NoProfile -Command \"Add-Type -AssemblyName System.Speech; "
                      "$voice = New-Object System.Speech.Synthesis.SpeechSynthesizer; "
                      "$voice.SelectVoiceByHints([System.Speech.Synthesis.VoiceGender]::Male); "
-                     "$voice.Rate = -2; $voice.Volume = 90; "
+                     "$voice.Rate = -1; $voice.Volume = 90; "
                      "$voice.Speak('" + safeText + "')\"";
     system(command.c_str());
 #else
